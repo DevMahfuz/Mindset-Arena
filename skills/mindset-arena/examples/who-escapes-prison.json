@@ -1,0 +1,116 @@
+{
+  "meta": {"title": "Who Escapes Prison?", "duration": 35, "fps": 30, "seed": 11, "theme": "varkyn", "watermark": null},
+  "header": {"lines": ["WHO ESCAPES", "*PRISON?*"]},
+  "layout": "lanes",
+  "music": {"style": "drift_phonk", "bpm": 130, "drop": 3.0, "volume": 0.75},
+  "lanes": [
+    {
+      "id": "mad", "label": "MADNESS",
+      "env": {"type": "prison", "seed": 1},
+      "env_keys": {"water": [[0, 0.04], [33, 0.3]]},
+      "props": [
+        {"type": "chain", "anchor_x": 0.06, "to": "mad", "break_t": 14.6},
+        {"type": "door", "x": 0.84, "open_t": 23.5},
+        {"type": "blood", "x": 0.33, "grow": [[13.2, 0], [15, 1]]}
+      ],
+      "character": {"x": 0.32, "face": "mad"},
+      "beats": [
+        {"t": 0, "a": "idle"},
+        {"t": 3.0, "a": "look"},
+        {"t": 6.0, "a": "strain"},
+        {"t": 10.0, "a": "idle"},
+        {"t": 12.8, "a": "strain"},
+        {"t": 14.6, "a": "cheer"},
+        {"t": 16.0, "a": "walk", "to_x": 0.76},
+        {"t": 19.2, "a": "crouch", "facing": 1},
+        {"t": 23.5, "a": "cheer"},
+        {"t": 25.0, "a": "walk", "to_x": 1.1}
+      ],
+      "say": [
+        {"t": 3.4, "text": "HAHAHA!", "style": "shout", "dur": 1.4},
+        {"t": 10.3, "text": "I don't need this arm anyway.", "dur": 2.2},
+        {"t": 21.0, "text": "Perfect fit.", "dur": 1.6}
+      ],
+      "fx": [{"t": 13.2, "kind": "blood", "x": 0.33, "y": 0.7, "n": 14}],
+      "shakes": [{"t": 13.2, "dur": 0.4, "amp": 10}],
+      "titles": [{"t": 15.0, "dur": 1.1, "text": "INSANITY"}],
+      "label_changes": [{"t": 15.0, "label": "INSANITY"}],
+      "badges": [{"t": 24.0, "text": "2ND"}]
+    },
+    {
+      "id": "obs", "label": "OBSESSION",
+      "env": {"type": "prison", "seed": 2},
+      "env_keys": {"water": [[0, 0.04], [33, 0.3]]},
+      "props": [
+        {"type": "chain", "anchor_x": 0.06, "to": "obs", "break_t": 16.0},
+        {"type": "door", "x": 0.84, "open_t": 27.0}
+      ],
+      "character": {"x": 0.32},
+      "beats": [
+        {"t": 0, "a": "idle"},
+        {"t": 3.0, "a": "strain"},
+        {"t": 8.5, "a": "collapse"},
+        {"t": 10.5, "a": "crawl", "to_x": 0.36},
+        {"t": 13.0, "a": "strain"},
+        {"t": 16.0, "a": "run", "to_x": 0.78},
+        {"t": 17.6, "a": "punch", "facing": 1},
+        {"t": 27.0, "a": "walk", "to_x": 1.1}
+      ],
+      "say": [
+        {"t": 4.0, "text": "I can't stop now!", "dur": 2.0},
+        {"t": 19.0, "text": "YOU WILL OPEN.", "style": "shout", "dur": 2.0},
+        {"t": 23.5, "text": "I'll never give up.", "dur": 2.0}
+      ],
+      "states": [{"t": 3.0, "glow": "#FF2030"}, {"t": 27.0, "glow": null}],
+      "shakes": [{"t": 16.0, "dur": 0.3, "amp": 8}],
+      "badges": [{"t": 27.3, "text": "3RD"}]
+    },
+    {
+      "id": "dis", "label": "DISCIPLINE",
+      "env": {"type": "prison", "seed": 3},
+      "env_keys": {"water": [[0, 0.04], [33, 0.3]]},
+      "props": [
+        {"type": "chain", "anchor_x": 0.06, "to": "dis", "break_t": 11.5},
+        {"type": "door", "x": 0.84, "open_t": 20.0}
+      ],
+      "character": {"x": 0.32},
+      "beats": [
+        {"t": 0, "a": "idle"},
+        {"t": 3.0, "a": "crouch", "facing": -1},
+        {"t": 5.5, "a": "strain"},
+        {"t": 8.0, "a": "crouch", "facing": -1},
+        {"t": 10.0, "a": "strain", "facing": 1},
+        {"t": 11.5, "a": "walk", "to_x": 0.77},
+        {"t": 15.5, "a": "crouch", "facing": 1},
+        {"t": 20.0, "a": "walk", "to_x": 1.1}
+      ],
+      "say": [
+        {"t": 3.3, "text": "Be patient.", "dur": 1.6},
+        {"t": 16.0, "text": "Almost there.", "dur": 1.8}
+      ],
+      "badges": [{"t": 20.3, "text": "1ST"}]
+    },
+    {
+      "id": "mot", "label": "MOTIVATION",
+      "env": {"type": "prison", "seed": 4},
+      "env_keys": {"water": [[0, 0.04], [12, 0.12], [30, 0.55]]},
+      "props": [
+        {"type": "chain", "anchor_x": 0.06, "to": "mot"}
+      ],
+      "character": {"x": 0.32},
+      "beats": [
+        {"t": 0, "a": "idle"},
+        {"t": 3.0, "a": "strain"},
+        {"t": 7.2, "a": "despair"},
+        {"t": 10.5, "a": "sit_sad"}
+      ],
+      "say": [
+        {"t": 3.3, "text": "Easy! I've got this!", "dur": 2.0},
+        {"t": 7.4, "text": "Why won't it work?!", "dur": 2.0},
+        {"t": 11.0, "text": "Maybe tomorrow...", "dur": 1.8}
+      ],
+      "lane_states": [{"t": 12.5, "grey": 1}]
+    }
+  ],
+  "ending": {"t": 30.5, "lines": ["WHICH ONE", "ARE *YOU?*"], "winner": "dis", "grey_others": true}
+}

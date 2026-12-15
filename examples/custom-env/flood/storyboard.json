@@ -1,0 +1,1286 @@
+{
+ "meta": {
+  "title": "Who Escapes the Flood?",
+  "duration": 35,
+  "fps": 30,
+  "seed": 21,
+  "theme": "varkyn"
+ },
+ "header": {
+  "lines": [
+   "WHO ESCAPES",
+   "THE *FLOOD?*"
+  ]
+ },
+ "layout": "lanes",
+ "music": {
+  "style": "drift_phonk",
+  "bpm": 130,
+  "drop": 3.0,
+  "volume": 0.75
+ },
+ "lanes": [
+  {
+   "id": "mad",
+   "label": "MADNESS",
+   "env": {
+    "type": "custom",
+    "module": "flood.py",
+    "class": "Flood",
+    "seed": 1,
+    "figure_scale": 1.9
+   },
+   "env_keys": {
+    "level": [
+     [
+      0,
+      0.9
+     ],
+     [
+      3,
+      0.88
+     ],
+     [
+      12,
+      0.76
+     ],
+     [
+      20,
+      0.66
+     ],
+     [
+      28,
+      0.55
+     ],
+     [
+      35,
+      0.5
+     ]
+    ]
+   },
+   "props": [
+    {
+     "type": "hatch",
+     "open_t": 23
+    },
+    {
+     "type": "tub",
+     "xk": [
+      [
+       0,
+       0.4
+      ],
+      [
+       16,
+       0.4
+      ],
+      [
+       23,
+       0.76
+      ],
+      [
+       35,
+       0.76
+      ]
+     ],
+     "yk": [
+      [
+       0,
+       0.86
+      ],
+      [
+       8,
+       0.86
+      ],
+      [
+       9,
+       0.8
+      ],
+      [
+       10,
+       0.787
+      ],
+      [
+       11,
+       0.773
+      ],
+      [
+       12,
+       0.76
+      ],
+      [
+       13,
+       0.748
+      ],
+      [
+       14,
+       0.735
+      ],
+      [
+       15,
+       0.723
+      ],
+      [
+       16,
+       0.71
+      ],
+      [
+       17,
+       0.698
+      ],
+      [
+       18,
+       0.685
+      ],
+      [
+       19,
+       0.672
+      ],
+      [
+       20,
+       0.66
+      ],
+      [
+       21,
+       0.646
+      ],
+      [
+       22,
+       0.633
+      ],
+      [
+       23,
+       0.619
+      ],
+      [
+       24,
+       0.605
+      ],
+      [
+       25,
+       0.591
+      ],
+      [
+       26,
+       0.578
+      ],
+      [
+       27,
+       0.564
+      ],
+      [
+       28,
+       0.55
+      ],
+      [
+       29,
+       0.543
+      ],
+      [
+       30,
+       0.536
+      ],
+      [
+       31,
+       0.529
+      ],
+      [
+       32,
+       0.521
+      ],
+      [
+       33,
+       0.514
+      ],
+      [
+       34,
+       0.507
+      ],
+      [
+       35,
+       0.5
+      ]
+     ],
+     "show": [
+      0,
+      24.2
+     ]
+    }
+   ],
+   "character": {
+    "x": 0.3,
+    "face": "mad",
+    "states": [
+     {
+      "t": 25,
+      "alpha": 0
+     }
+    ]
+   },
+   "beats": [
+    {
+     "t": 0,
+     "a": "idle"
+    },
+    {
+     "t": 3,
+     "a": "look"
+    },
+    {
+     "t": 6,
+     "a": "walk",
+     "to_x": 0.4
+    },
+    {
+     "t": 8,
+     "a": "sit_meditate",
+     "ground": 0.86
+    },
+    {
+     "t": 9.0,
+     "a": "sit_meditate",
+     "ground": 0.81
+    },
+    {
+     "t": 9.5,
+     "a": "sit_meditate",
+     "ground": 0.803
+    },
+    {
+     "t": 10.0,
+     "a": "sit_meditate",
+     "ground": 0.797
+    },
+    {
+     "t": 10.5,
+     "a": "sit_meditate",
+     "ground": 0.79
+    },
+    {
+     "t": 11.0,
+     "a": "sit_meditate",
+     "ground": 0.783
+    },
+    {
+     "t": 11.5,
+     "a": "sit_meditate",
+     "ground": 0.777
+    },
+    {
+     "t": 12.0,
+     "a": "sit_meditate",
+     "ground": 0.77
+    },
+    {
+     "t": 12.5,
+     "a": "sit_meditate",
+     "ground": 0.764
+    },
+    {
+     "t": 13.0,
+     "a": "sit_meditate",
+     "ground": 0.758
+    },
+    {
+     "t": 13.5,
+     "a": "sit_meditate",
+     "ground": 0.751
+    },
+    {
+     "t": 14.0,
+     "a": "sit_meditate",
+     "ground": 0.745
+    },
+    {
+     "t": 14.5,
+     "a": "sit_meditate",
+     "ground": 0.739
+    },
+    {
+     "t": 15.0,
+     "a": "sit_meditate",
+     "ground": 0.733
+    },
+    {
+     "t": 15.5,
+     "a": "sit_meditate",
+     "ground": 0.726
+    },
+    {
+     "t": 16.0,
+     "a": "sit_meditate",
+     "ground": 0.72,
+     "to_x": 0.426,
+     "ease": "linear"
+    },
+    {
+     "t": 16.5,
+     "a": "sit_meditate",
+     "ground": 0.714,
+     "to_x": 0.451,
+     "ease": "linear"
+    },
+    {
+     "t": 17.0,
+     "a": "sit_meditate",
+     "ground": 0.708,
+     "to_x": 0.477,
+     "ease": "linear"
+    },
+    {
+     "t": 17.5,
+     "a": "sit_meditate",
+     "ground": 0.701,
+     "to_x": 0.503,
+     "ease": "linear"
+    },
+    {
+     "t": 18.0,
+     "a": "sit_meditate",
+     "ground": 0.695,
+     "to_x": 0.529,
+     "ease": "linear"
+    },
+    {
+     "t": 18.5,
+     "a": "sit_meditate",
+     "ground": 0.689,
+     "to_x": 0.554,
+     "ease": "linear"
+    },
+    {
+     "t": 19.0,
+     "a": "sit_meditate",
+     "ground": 0.682,
+     "to_x": 0.58,
+     "ease": "linear"
+    },
+    {
+     "t": 19.5,
+     "a": "sit_meditate",
+     "ground": 0.676,
+     "to_x": 0.606,
+     "ease": "linear"
+    },
+    {
+     "t": 20.0,
+     "a": "sit_meditate",
+     "ground": 0.67,
+     "to_x": 0.631,
+     "ease": "linear"
+    },
+    {
+     "t": 20.5,
+     "a": "sit_meditate",
+     "ground": 0.663,
+     "to_x": 0.657,
+     "ease": "linear"
+    },
+    {
+     "t": 21.0,
+     "a": "sit_meditate",
+     "ground": 0.656,
+     "to_x": 0.683,
+     "ease": "linear"
+    },
+    {
+     "t": 21.5,
+     "a": "sit_meditate",
+     "ground": 0.649,
+     "to_x": 0.709,
+     "ease": "linear"
+    },
+    {
+     "t": 22.0,
+     "a": "sit_meditate",
+     "ground": 0.643,
+     "to_x": 0.734,
+     "ease": "linear"
+    },
+    {
+     "t": 22.5,
+     "a": "sit_meditate",
+     "ground": 0.636,
+     "to_x": 0.76,
+     "ease": "linear"
+    },
+    {
+     "t": 23,
+     "a": "climb",
+     "y": 0.319,
+     "to_y": 0.02,
+     "dur": 2
+    }
+   ],
+   "say": [
+    {
+     "t": 3.4,
+     "text": "HAHAHA!",
+     "dur": 1.4,
+     "style": "shout"
+    },
+    {
+     "t": 9.2,
+     "text": "My boat has arrived.",
+     "dur": 1.8
+    },
+    {
+     "t": 21,
+     "text": "Perfect fit.",
+     "dur": 1.6
+    }
+   ],
+   "titles": [
+    {
+     "t": 15,
+     "dur": 1.1,
+     "text": "INSANITY"
+    }
+   ],
+   "label_changes": [
+    {
+     "t": 15,
+     "label": "INSANITY",
+     "color": "#A6EB1F"
+    }
+   ],
+   "badges": [
+    {
+     "t": 24,
+     "text": "2ND"
+    }
+   ]
+  },
+  {
+   "id": "obs",
+   "label": "OBSESSION",
+   "env": {
+    "type": "custom",
+    "module": "flood.py",
+    "class": "Flood",
+    "seed": 2,
+    "figure_scale": 1.9
+   },
+   "env_keys": {
+    "level": [
+     [
+      0,
+      0.9
+     ],
+     [
+      3,
+      0.88
+     ],
+     [
+      12,
+      0.76
+     ],
+     [
+      20,
+      0.66
+     ],
+     [
+      28,
+      0.55
+     ],
+     [
+      35,
+      0.5
+     ]
+    ]
+   },
+   "props": [
+    {
+     "type": "hatch",
+     "open_t": 27
+    }
+   ],
+   "character": {
+    "x": 0.3,
+    "states": [
+     {
+      "t": 3,
+      "glow": "#FF2030"
+     },
+     {
+      "t": 29,
+      "alpha": 0
+     }
+    ]
+   },
+   "beats": [
+    {
+     "t": 0,
+     "a": "idle"
+    },
+    {
+     "t": 3,
+     "a": "run",
+     "to_x": 0.76
+    },
+    {
+     "t": 4.5,
+     "a": "jump"
+    },
+    {
+     "t": 5.1,
+     "a": "punch",
+     "facing": 1
+    },
+    {
+     "t": 8,
+     "a": "crouch"
+    },
+    {
+     "t": 8.8,
+     "a": "crawl",
+     "ground": 1.04,
+     "to_x": 0.5,
+     "dur": 2
+    },
+    {
+     "t": 10.8,
+     "a": "strain",
+     "ground": 0.92
+    },
+    {
+     "t": 13,
+     "a": "collapse"
+    },
+    {
+     "t": 14.0,
+     "a": "lie",
+     "ground": 0.765
+    },
+    {
+     "t": 14.5,
+     "a": "lie",
+     "ground": 0.759
+    },
+    {
+     "t": 15.0,
+     "a": "lie",
+     "ground": 0.753
+    },
+    {
+     "t": 15.5,
+     "a": "lie",
+     "ground": 0.746
+    },
+    {
+     "t": 16.0,
+     "a": "lie",
+     "ground": 0.74
+    },
+    {
+     "t": 16.5,
+     "a": "lie",
+     "ground": 0.734
+    },
+    {
+     "t": 17.0,
+     "a": "crawl",
+     "ground": 0.748,
+     "to_x": 0.603,
+     "ease": "linear"
+    },
+    {
+     "t": 17.5,
+     "a": "crawl",
+     "ground": 0.741,
+     "to_x": 0.655,
+     "ease": "linear"
+    },
+    {
+     "t": 18.0,
+     "a": "crawl",
+     "ground": 0.735,
+     "to_x": 0.708,
+     "ease": "linear"
+    },
+    {
+     "t": 18.5,
+     "a": "crawl",
+     "ground": 0.729,
+     "to_x": 0.76,
+     "ease": "linear"
+    },
+    {
+     "t": 19.0,
+     "a": "punch",
+     "ground": 0.792
+    },
+    {
+     "t": 19.5,
+     "a": "punch",
+     "ground": 0.786
+    },
+    {
+     "t": 20.0,
+     "a": "punch",
+     "ground": 0.78
+    },
+    {
+     "t": 20.5,
+     "a": "punch",
+     "ground": 0.773
+    },
+    {
+     "t": 21.0,
+     "a": "punch",
+     "ground": 0.766
+    },
+    {
+     "t": 21.5,
+     "a": "punch",
+     "ground": 0.759
+    },
+    {
+     "t": 22.0,
+     "a": "punch",
+     "ground": 0.753
+    },
+    {
+     "t": 22.5,
+     "a": "punch",
+     "ground": 0.746
+    },
+    {
+     "t": 23.0,
+     "a": "punch",
+     "ground": 0.739
+    },
+    {
+     "t": 23.5,
+     "a": "punch",
+     "ground": 0.732
+    },
+    {
+     "t": 24.0,
+     "a": "punch",
+     "ground": 0.725
+    },
+    {
+     "t": 24.5,
+     "a": "punch",
+     "ground": 0.718
+    },
+    {
+     "t": 25.0,
+     "a": "punch",
+     "ground": 0.711
+    },
+    {
+     "t": 25.5,
+     "a": "punch",
+     "ground": 0.704
+    },
+    {
+     "t": 26.0,
+     "a": "punch",
+     "ground": 0.698
+    },
+    {
+     "t": 26.5,
+     "a": "punch",
+     "ground": 0.691
+    },
+    {
+     "t": 27,
+     "a": "climb",
+     "y": 0.264,
+     "to_y": 0.02,
+     "dur": 2
+    }
+   ],
+   "say": [
+    {
+     "t": 4,
+     "text": "I can't stop now!",
+     "dur": 2
+    },
+    {
+     "t": 11,
+     "text": "Where is the lever?!",
+     "dur": 1.8
+    },
+    {
+     "t": 19.4,
+     "text": "OPEN!",
+     "dur": 1.8,
+     "style": "shout"
+    },
+    {
+     "t": 24,
+     "text": "I'll never give up.",
+     "dur": 2
+    }
+   ],
+   "badges": [
+    {
+     "t": 27.4,
+     "text": "3RD"
+    }
+   ]
+  },
+  {
+   "id": "dis",
+   "label": "DISCIPLINE",
+   "env": {
+    "type": "custom",
+    "module": "flood.py",
+    "class": "Flood",
+    "seed": 3,
+    "figure_scale": 1.9
+   },
+   "env_keys": {
+    "level": [
+     [
+      0,
+      0.9
+     ],
+     [
+      3,
+      0.88
+     ],
+     [
+      12,
+      0.76
+     ],
+     [
+      20,
+      0.66
+     ],
+     [
+      28,
+      0.55
+     ],
+     [
+      35,
+      0.5
+     ]
+    ]
+   },
+   "props": [
+    {
+     "type": "hatch",
+     "open_t": 20
+    },
+    {
+     "type": "stack",
+     "x": 0.74,
+     "at": [
+      6.5,
+      10.6,
+      14.6
+     ]
+    }
+   ],
+   "character": {
+    "x": 0.3,
+    "states": [
+     {
+      "t": 22.2,
+      "alpha": 0
+     }
+    ]
+   },
+   "beats": [
+    {
+     "t": 0,
+     "a": "idle"
+    },
+    {
+     "t": 3,
+     "a": "look"
+    },
+    {
+     "t": 4.5,
+     "a": "walk",
+     "to_x": 0.15,
+     "p": {
+      "arms": "down"
+     }
+    },
+    {
+     "t": 5,
+     "a": "walk",
+     "to_x": 0.62,
+     "dur": 1.5,
+     "p": {
+      "arms": "carry"
+     }
+    },
+    {
+     "t": 6.5,
+     "a": "crouch"
+    },
+    {
+     "t": 7.5,
+     "a": "walk",
+     "to_x": 0.15
+    },
+    {
+     "t": 9,
+     "a": "walk",
+     "to_x": 0.64,
+     "p": {
+      "arms": "carry"
+     }
+    },
+    {
+     "t": 10.6,
+     "a": "crouch"
+    },
+    {
+     "t": 11.5,
+     "a": "walk",
+     "to_x": 0.15
+    },
+    {
+     "t": 13,
+     "a": "walk",
+     "to_x": 0.64,
+     "p": {
+      "arms": "carry"
+     }
+    },
+    {
+     "t": 14.6,
+     "a": "crouch"
+    },
+    {
+     "t": 15.6,
+     "a": "jump",
+     "x": 0.7,
+     "ground": 0.77
+    },
+    {
+     "t": 16.6,
+     "a": "jump",
+     "ground": 0.64,
+     "to_x": 0.74
+    },
+    {
+     "t": 17.6,
+     "a": "jump",
+     "ground": 0.51,
+     "to_x": 0.78
+    },
+    {
+     "t": 18.6,
+     "a": "lift",
+     "ground": 0.51
+    },
+    {
+     "t": 20.8,
+     "a": "climb",
+     "y": 0.2,
+     "to_y": 0.02,
+     "dur": 1.6
+    }
+   ],
+   "say": [
+    {
+     "t": 3.3,
+     "text": "Be patient.",
+     "dur": 1.6
+    },
+    {
+     "t": 10.8,
+     "text": "One more.",
+     "dur": 1.5
+    },
+    {
+     "t": 17,
+     "text": "Almost there.",
+     "dur": 1.8
+    }
+   ],
+   "badges": [
+    {
+     "t": 20.4,
+     "text": "1ST"
+    }
+   ]
+  },
+  {
+   "id": "mot",
+   "label": "MOTIVATION",
+   "env": {
+    "type": "custom",
+    "module": "flood.py",
+    "class": "Flood",
+    "seed": 4,
+    "figure_scale": 1.9
+   },
+   "env_keys": {
+    "level": [
+     [
+      0,
+      0.9
+     ],
+     [
+      3,
+      0.88
+     ],
+     [
+      12,
+      0.76
+     ],
+     [
+      20,
+      0.66
+     ],
+     [
+      28,
+      0.55
+     ],
+     [
+      35,
+      0.5
+     ]
+    ]
+   },
+   "props": [
+    {
+     "type": "hatch"
+    },
+    {
+     "type": "crate",
+     "x": 0.3,
+     "size": 0.13
+    }
+   ],
+   "character": {
+    "x": 0.3
+   },
+   "beats": [
+    {
+     "t": 0,
+     "a": "idle"
+    },
+    {
+     "t": 3,
+     "a": "run",
+     "to_x": 0.76
+    },
+    {
+     "t": 4.8,
+     "a": "jump"
+    },
+    {
+     "t": 5.6,
+     "a": "jump"
+    },
+    {
+     "t": 6.4,
+     "a": "jump"
+    },
+    {
+     "t": 7.2,
+     "a": "despair"
+    },
+    {
+     "t": 9,
+     "a": "walk",
+     "to_x": 0.3
+    },
+    {
+     "t": 10.4,
+     "a": "sit_sad",
+     "ground": 0.77
+    },
+    {
+     "t": 15.0,
+     "a": "sit_sad",
+     "ground": 0.733
+    },
+    {
+     "t": 15.5,
+     "a": "sit_sad",
+     "ground": 0.726
+    },
+    {
+     "t": 16.0,
+     "a": "sit_sad",
+     "ground": 0.72
+    },
+    {
+     "t": 16.5,
+     "a": "sit_sad",
+     "ground": 0.714
+    },
+    {
+     "t": 17.0,
+     "a": "sit_sad",
+     "ground": 0.708
+    },
+    {
+     "t": 17.5,
+     "a": "sit_sad",
+     "ground": 0.701
+    },
+    {
+     "t": 18.0,
+     "a": "sit_sad",
+     "ground": 0.695
+    },
+    {
+     "t": 18.5,
+     "a": "sit_sad",
+     "ground": 0.689
+    },
+    {
+     "t": 19.0,
+     "a": "sit_sad",
+     "ground": 0.682
+    },
+    {
+     "t": 19.5,
+     "a": "sit_sad",
+     "ground": 0.676
+    },
+    {
+     "t": 20.0,
+     "a": "sit_sad",
+     "ground": 0.67
+    },
+    {
+     "t": 20.5,
+     "a": "sit_sad",
+     "ground": 0.663
+    },
+    {
+     "t": 21.0,
+     "a": "sit_sad",
+     "ground": 0.656
+    },
+    {
+     "t": 21.5,
+     "a": "sit_sad",
+     "ground": 0.649
+    },
+    {
+     "t": 22.0,
+     "a": "sit_sad",
+     "ground": 0.643
+    },
+    {
+     "t": 22.5,
+     "a": "sit_sad",
+     "ground": 0.636
+    },
+    {
+     "t": 23.0,
+     "a": "sit_sad",
+     "ground": 0.629
+    },
+    {
+     "t": 23.5,
+     "a": "sit_sad",
+     "ground": 0.622
+    },
+    {
+     "t": 24.0,
+     "a": "sit_sad",
+     "ground": 0.615
+    },
+    {
+     "t": 24.5,
+     "a": "sit_sad",
+     "ground": 0.608
+    },
+    {
+     "t": 25.0,
+     "a": "sit_sad",
+     "ground": 0.601
+    },
+    {
+     "t": 25.5,
+     "a": "sit_sad",
+     "ground": 0.594
+    },
+    {
+     "t": 26.0,
+     "a": "sit_sad",
+     "ground": 0.588
+    },
+    {
+     "t": 26.5,
+     "a": "sit_sad",
+     "ground": 0.581
+    },
+    {
+     "t": 27.0,
+     "a": "sit_sad",
+     "ground": 0.574
+    },
+    {
+     "t": 27.5,
+     "a": "sit_sad",
+     "ground": 0.567
+    },
+    {
+     "t": 28.0,
+     "a": "sit_sad",
+     "ground": 0.56
+    },
+    {
+     "t": 28.5,
+     "a": "sit_sad",
+     "ground": 0.556
+    },
+    {
+     "t": 29.0,
+     "a": "sit_sad",
+     "ground": 0.553
+    },
+    {
+     "t": 29.5,
+     "a": "sit_sad",
+     "ground": 0.549
+    },
+    {
+     "t": 30.0,
+     "a": "sit_sad",
+     "ground": 0.546
+    },
+    {
+     "t": 30.5,
+     "a": "sit_sad",
+     "ground": 0.542
+    },
+    {
+     "t": 31.0,
+     "a": "sit_sad",
+     "ground": 0.539
+    },
+    {
+     "t": 31.5,
+     "a": "sit_sad",
+     "ground": 0.535
+    },
+    {
+     "t": 32.0,
+     "a": "sit_sad",
+     "ground": 0.531
+    },
+    {
+     "t": 32.5,
+     "a": "sit_sad",
+     "ground": 0.528
+    },
+    {
+     "t": 33.0,
+     "a": "sit_sad",
+     "ground": 0.524
+    },
+    {
+     "t": 33.5,
+     "a": "sit_sad",
+     "ground": 0.521
+    },
+    {
+     "t": 34.0,
+     "a": "sit_sad",
+     "ground": 0.517
+    },
+    {
+     "t": 34.5,
+     "a": "sit_sad",
+     "ground": 0.514
+    }
+   ],
+   "say": [
+    {
+     "t": 4.8,
+     "text": "Easy! I've got this!",
+     "dur": 2
+    },
+    {
+     "t": 7.4,
+     "text": "Why won't it open?!",
+     "dur": 2
+    },
+    {
+     "t": 11.4,
+     "text": "Maybe tomorrow...",
+     "dur": 1.8
+    }
+   ],
+   "lane_states": [
+    {
+     "t": 12.5,
+     "grey": 1
+    }
+   ]
+  }
+ ],
+ "sfx": [
+  {
+   "t": 0.3,
+   "name": "thunder",
+   "vol": 0.7
+  },
+  {
+   "t": 3,
+   "name": "splash",
+   "vol": 0.7
+  },
+  {
+   "t": 8.8,
+   "name": "splash",
+   "vol": 0.8
+  },
+  {
+   "t": 13.1,
+   "name": "splash",
+   "vol": 0.9
+  },
+  {
+   "t": 20,
+   "name": "door",
+   "vol": 0.8
+  },
+  {
+   "t": 23,
+   "name": "door",
+   "vol": 0.7
+  },
+  {
+   "t": 27,
+   "name": "door",
+   "vol": 0.7
+  },
+  {
+   "t": 12.5,
+   "name": "fail",
+   "vol": 0.9
+  },
+  {
+   "t": 20.4,
+   "name": "ding",
+   "vol": 1
+  },
+  {
+   "t": 24,
+   "name": "ding",
+   "vol": 0.8
+  },
+  {
+   "t": 27.4,
+   "name": "ding",
+   "vol": 0.7
+  }
+ ],
+ "ending": {
+  "t": 30.5,
+  "lines": [
+   "WHICH ONE",
+   "ARE *YOU?*"
+  ],
+  "winner": "dis",
+  "grey_others": true
+ }
+}

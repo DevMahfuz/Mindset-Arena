@@ -1,0 +1,50 @@
+{
+  "meta": {"title": "365 Days On One Bar", "duration": 34, "fps": 30, "seed": 5, "theme": "mindframe"},
+  "header": {"hide": true},
+  "layout": "stage",
+  "stage_top": 360, "stage_bottom": 1600,
+  "music": {"style": "tension", "bpm": 120, "drop": 4.0},
+  "hud": {
+    "y": 120,
+    "big": [[0, "DAY 1"], [10.9, "DAY 30"], [22.9, "DAY 365"]],
+    "counters": [
+      {"label": "MOTIVATION", "keys": [[0, 0], [5, 8], [34, 8]], "value_colored": false},
+      {"label": "DISCIPLINE", "keys": [[0, 0], [9, 14], [11, 1348], [21, 1360], [23, 4237], [34, 4260]], "value_colored": false},
+      {"label": "OBSESSION", "label_colored": true, "color": "#EE2A3C", "keys": [[0, 0], [9, 34], [11, 5694], [21, 5720], [23, 18491], [31, 18512]], "value_colored": false}
+    ]
+  },
+  "stage": {
+    "id": "stage", "label": "STAGE",
+    "env": {"type": "night_park", "seed": 3, "lamps_x": [0.1, 0.9], "figure_scale": 3.4},
+    "env_keys": {"rain": [[0, 0], [22.9, 0], [23, 0.8]]},
+    "props": [{"type": "bar", "x0": 0.04, "x1": 0.96, "y": 0.18}],
+    "characters": [
+      {"id": "mot", "name": "motivation", "x": 0.18, "style": "white",
+       "beats": [
+         {"t": 0, "a": "hang", "y": 0.18},
+         {"t": 1.5, "a": "pullup", "y": 0.18, "p": {"period": 0.6}},
+         {"t": 5, "a": "hang", "y": 0.18},
+         {"t": 6.5, "a": "sit_meditate"}
+       ],
+       "say": [{"t": 7, "text": "I'll *never* make it.", "dur": 2.0, "color": "#FFFFFF"}],
+       "states": [{"t": 12, "grey": 0.6}]},
+      {"id": "dis", "name": "discipline", "x": 0.5, "style": "white",
+       "beats": [
+         {"t": 0, "a": "hang", "y": 0.18},
+         {"t": 1.5, "a": "pullup", "y": 0.18, "p": {"period": 1.0}},
+         {"t": 7.5, "a": "idle"},
+         {"t": 9, "a": "pullup", "y": 0.18, "p": {"period": 1.0}}
+       ]},
+      {"id": "obs", "name": "obsession", "x": 0.82, "style": "white",
+       "beats": [
+         {"t": 0, "a": "hang", "y": 0.18},
+         {"t": 1.5, "a": "pullup", "y": 0.18, "p": {"period": 0.45}},
+         {"t": 29, "a": "hang", "y": 0.18},
+         {"t": 31, "a": "collapse"}
+       ],
+       "states": [{"t": 1.5, "glow": "#FF2040"}, {"t": 30, "grey": 0.8}]}
+    ]
+  },
+  "cards": [{"t": 10, "dur": 1.6, "text": "30 DAYS LATER"}, {"t": 22, "dur": 1.6, "text": "365 DAYS LATER"}],
+  "ending": {"t": 31.5, "lines": ["WHICH ONE ARE *YOU?*"], "winner": "stage", "grey_others": false}
+}

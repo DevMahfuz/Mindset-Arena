@@ -1,0 +1,87 @@
+{
+  "meta": {"title": "Who Reaches The Diamonds?", "duration": 32, "fps": 30, "seed": 23, "theme": "mindframe"},
+  "header": {"lines": ["WHO REACHES THE *DIAMONDS?*"], "size": 58},
+  "layout": "lanes",
+  "music": {"style": "dark_piano_phonk", "bpm": 128, "drop": 3.5},
+  "lanes": [
+    {
+      "id": "ang", "label": "ANGER", "color": "#FF5A6E",
+      "env": {"type": "mine", "seed": 5},
+      "env_keys": {"wall": [[0, 0.5], [12, 0.52], [16, 0.62], [24, 0.8]], "dust": [[13, 0], [14, 0.8], [17, 0]]},
+      "props": [{"type": "diamonds", "x0": 0.86, "x1": 0.99, "n": 10}],
+      "character": {"x": 0.4, "style": "white"},
+      "beats": [
+        {"t": 0, "a": "idle", "facing": 1},
+        {"t": 3.5, "a": "swing", "p": {"period": 0.9}},
+        {"t": 12.5, "a": "punch", "x": 0.44, "p": {"period": 0.32}},
+        {"t": 16, "a": "swing", "to_x": 0.55, "p": {"period": 0.45}},
+        {"t": 24, "a": "swing", "x": 0.72, "p": {"period": 0.42}},
+        {"t": 27, "a": "collapse"}
+      ],
+      "say": [
+        {"t": 12.6, "text": "I DON'T NEED THIS!", "style": "shout", "dur": 1.6},
+        {"t": 19, "text": "I'LL BREAK THROUGH!", "style": "shout", "dur": 1.6}
+      ],
+      "states": [{"t": 12.5, "glow": "#FF2040", "color": "#FF7A8A"}, {"t": 27, "glow": null}],
+      "shakes": [{"t": 12.6, "dur": 0.5, "amp": 8}]
+    },
+    {
+      "id": "obs", "label": "OBSESSION", "color": "#EE2A3C",
+      "env": {"type": "mine", "seed": 6},
+      "env_keys": {"wall": [[0, 0.5], [10, 0.6], [20, 0.72], [29, 0.82]]},
+      "props": [{"type": "diamonds", "x0": 0.88, "x1": 0.99, "n": 10}],
+      "character": {"x": 0.4, "style": "white"},
+      "beats": [
+        {"t": 0, "a": "idle"},
+        {"t": 3.5, "a": "swing", "to_x": 0.5, "p": {"period": 0.5}},
+        {"t": 10, "a": "swing", "to_x": 0.6, "p": {"period": 0.45}},
+        {"t": 20, "a": "swing", "to_x": 0.71, "p": {"period": 0.6}}
+      ],
+      "say": [
+        {"t": 5, "text": "I gotta be faster.", "dur": 1.8},
+        {"t": 11, "text": "I'm too slow!", "dur": 1.6}
+      ],
+      "states": [{"t": 9, "glow": "#FF2030"}]
+    },
+    {
+      "id": "dis", "label": "DISCIPLINE", "color": "#F7A21B",
+      "env": {"type": "mine", "seed": 7},
+      "env_keys": {"wall": [[0, 0.5], [28, 0.86]], "diamond_glow": [[27, 0], [28, 1]]},
+      "props": [{"type": "diamonds", "x0": 0.88, "x1": 0.99, "n": 12, "glow": [[27, 0], [28.5, 1]]}],
+      "character": {"x": 0.4, "style": "white"},
+      "beats": [
+        {"t": 0, "a": "idle"},
+        {"t": 3.5, "a": "swing", "to_x": 0.76, "p": {"period": 0.8}},
+        {"t": 28, "a": "cheer"}
+      ],
+      "say": [
+        {"t": 4.5, "text": "I can do this.", "dur": 1.8},
+        {"t": 14, "text": "Be patient.", "dur": 1.6}
+      ],
+      "badges": [{"t": 28, "text": "FOUND IT"}],
+      "fx": [{"t": 28, "kind": "stars", "x": 0.85, "y": 0.55, "n": 20}]
+    },
+    {
+      "id": "mot", "label": "MOTIVATION", "color": "#F7A21B",
+      "env": {"type": "mine", "seed": 8},
+      "env_keys": {"wall": [[0, 0.5], [8, 0.58]]},
+      "props": [
+        {"type": "diamonds", "x0": 0.64, "x1": 0.99, "n": 28},
+        {"type": "item", "kind": "pickaxe", "x": 0.6, "show": [11.5, 40]}
+      ],
+      "character": {"x": 0.4, "style": "white"},
+      "beats": [
+        {"t": 0, "a": "idle"},
+        {"t": 3.5, "a": "swing", "to_x": 0.5, "p": {"period": 0.55}},
+        {"t": 8, "a": "look"},
+        {"t": 11.5, "a": "tired", "to_x": 0.05}
+      ],
+      "say": [
+        {"t": 4, "text": "I'll find it.", "dur": 1.5},
+        {"t": 8.5, "text": "??", "dur": 1.5}
+      ],
+      "lane_states": [{"t": 13, "grey": 1}]
+    }
+  ],
+  "ending": {"t": 29.5, "lines": ["WHICH ONE ARE *YOU?*"], "winner": "dis"}
+}

@@ -1,0 +1,312 @@
+{
+ "meta": {
+  "title": "Who Reaches The Top?",
+  "duration": 34,
+  "fps": 30,
+  "seed": 77,
+  "theme": "neon"
+ },
+ "header": {
+  "lines": [
+   "WHO REACHES",
+   "THE *TOP?*"
+  ],
+  "until": 4.0,
+  "y_offset": 40
+ },
+ "layout": "stage",
+ "stage_top": 0,
+ "stage_bottom": 1920,
+ "music": {
+  "style": "drift_phonk",
+  "bpm": 128,
+  "drop": 3.5
+ },
+ "stage": {
+  "id": "stage",
+  "label": "TOP",
+  "env": {
+   "type": "neon_void",
+   "seed": 9,
+   "ground": 0.97,
+   "figure_scale": 2.6
+  },
+  "env_keys": {
+   "scroll": [
+    [
+     3.5,
+     0
+    ],
+    [
+     30,
+     1.4
+    ]
+   ],
+   "fog": [
+    [
+     0,
+     0.3
+    ],
+    [
+     20,
+     0.6
+    ]
+   ]
+  },
+  "props": [
+   {
+    "type": "rope",
+    "x": 0.16
+   },
+   {
+    "type": "rope",
+    "x": 0.39
+   },
+   {
+    "type": "rope",
+    "x": 0.62
+   },
+   {
+    "type": "rope",
+    "x": 0.85
+   },
+   {
+    "type": "platform",
+    "x0": 0,
+    "x1": 1,
+    "y": 0.34,
+    "flag_x": 0.6,
+    "show": [
+     25,
+     40
+    ]
+   }
+  ],
+  "characters": [
+   {
+    "id": "mot",
+    "name": "motivation",
+    "x": 0.16,
+    "style": "neon",
+    "beats": [
+     {
+      "t": 0,
+      "a": "hang",
+      "y": 0.72
+     },
+     {
+      "t": 3.5,
+      "a": "climb",
+      "to_y": 0.5,
+      "dur": 4,
+      "p": {
+       "period": 0.5
+      }
+     },
+     {
+      "t": 7.5,
+      "a": "hang",
+      "y": 0.5
+     },
+     {
+      "t": 11,
+      "a": "climb",
+      "to_y": 0.9,
+      "dur": 2.5,
+      "p": {
+       "period": 1.6
+      }
+     },
+     {
+      "t": 13.5,
+      "a": "sit_sad"
+     }
+    ],
+    "say": [
+     {
+      "t": 4,
+      "text": "Let's GO!",
+      "side": "beside"
+     },
+     {
+      "t": 8,
+      "text": "My arms...",
+      "side": "beside"
+     }
+    ],
+    "states": [
+     {
+      "t": 14,
+      "grey": 1
+     }
+    ]
+   },
+   {
+    "id": "ego",
+    "name": "ego",
+    "x": 0.39,
+    "style": "neon",
+    "beats": [
+     {
+      "t": 0,
+      "a": "hang",
+      "y": 0.72
+     },
+     {
+      "t": 3.5,
+      "a": "climb",
+      "to_y": 0.4,
+      "dur": 7,
+      "p": {
+       "period": 0.45
+      }
+     },
+     {
+      "t": 10.5,
+      "a": "hang",
+      "y": 0.4,
+      "p": {}
+     },
+     {
+      "t": 12.3,
+      "a": "fall",
+      "y": 0.47,
+      "to_y": 0.9,
+      "dur": 0.7,
+      "ease": "in",
+      "p": {
+       "spin": 200
+      }
+     },
+     {
+      "t": 13.0,
+      "a": "lie"
+     }
+    ],
+    "say": [
+     {
+      "t": 5,
+      "text": "Watch me.",
+      "side": "beside"
+     },
+     {
+      "t": 10.6,
+      "text": "Too easy!",
+      "side": "beside"
+     }
+    ],
+    "states": [
+     {
+      "t": 12.6,
+      "grey": 1
+     }
+    ]
+   },
+   {
+    "id": "obs",
+    "name": "obsession",
+    "x": 0.62,
+    "style": "neon",
+    "beats": [
+     {
+      "t": 0,
+      "a": "hang",
+      "y": 0.72
+     },
+     {
+      "t": 3.5,
+      "a": "climb",
+      "to_y": 0.36,
+      "dur": 20,
+      "p": {
+       "period": 0.4
+      }
+     },
+     {
+      "t": 23.5,
+      "a": "hang",
+      "y": 0.36
+     },
+     {
+      "t": 25.5,
+      "a": "fall",
+      "y": 0.43,
+      "to_y": 0.9,
+      "dur": 0.75,
+      "ease": "in"
+     },
+     {
+      "t": 26.25,
+      "a": "lie"
+     }
+    ],
+    "say": [
+     {
+      "t": 15,
+      "text": "Faster!",
+      "side": "beside"
+     }
+    ],
+    "states": [
+     {
+      "t": 3.5,
+      "glow": "#C040FF"
+     },
+     {
+      "t": 26,
+      "grey": 1
+     }
+    ]
+   },
+   {
+    "id": "dis",
+    "name": "discipline",
+    "x": 0.85,
+    "style": "neon",
+    "beats": [
+     {
+      "t": 0,
+      "a": "hang",
+      "y": 0.72
+     },
+     {
+      "t": 3.5,
+      "a": "climb",
+      "to_y": 0.345,
+      "dur": 21.5,
+      "p": {
+       "period": 0.9
+      }
+     },
+     {
+      "t": 25,
+      "a": "cheer",
+      "x": 0.85,
+      "ground": 0.34
+     }
+    ],
+    "say": [
+     {
+      "t": 9,
+      "text": "One more.",
+      "side": "beside"
+     },
+     {
+      "t": 20,
+      "text": "Keep going.",
+      "side": "beside"
+     }
+    ]
+   }
+  ]
+ },
+ "ending": {
+  "t": 30,
+  "lines": [
+   "WHICH ONE",
+   "ARE *YOU?*"
+  ],
+  "winner": "stage",
+  "grey_others": false
+ }
+}

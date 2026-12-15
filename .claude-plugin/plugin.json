@@ -1,0 +1,8 @@
+{
+  "name": "mindset-arena",
+  "version": "1.0.0",
+  "description": "Makes vertical 'Motivation vs Discipline vs Obsession vs Madness' stick-figure shorts entirely in code, with procedural phonk music and a YouTube publish kit.",
+  "author": { "name": "YOUR NAME" },
+  "license": "MIT",
+  "keywords": ["video", "shorts", "animation", "youtube", "skill"]
+}

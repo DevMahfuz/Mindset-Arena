@@ -1,0 +1,72 @@
+{
+  "meta": {"title": "Who Escapes The Fire?", "duration": 36, "fps": 30, "seed": 41, "theme": "varkyn"},
+  "header": {"lines": ["WHO ESCAPES", "*THE FIRE?*"]},
+  "music": {"style": "drift_phonk", "bpm": 132, "drop": 2.5},
+  "lanes": [
+    {
+      "id": "mad", "label": "MADNESS",
+      "env": {"type": "fire", "seed": 2},
+      "env_keys": {"fire": [[0, 0.2], [20, 0.9]], "smoke": [[0, 0.1], [20, 0.5]]},
+      "props": [{"type": "beam", "x": 0.55, "w": 0.3, "fall_t": 9.0, "angle": 6}],
+      "character": {"x": 0.25, "face": "mad"},
+      "beats": [
+        {"t": 0, "a": "idle"},
+        {"t": 2.5, "a": "run", "to_x": 0.5},
+        {"t": 8.8, "a": "collapse"},
+        {"t": 10.5, "a": "crawl", "to_x": 0.95, "dur": 18},
+        {"t": 29, "a": "lie", "p": {"back": true}}
+      ],
+      "say": [{"t": 11, "text": "HAHAHA!", "style": "shout"}, {"t": 29.2, "text": "HA! Made it!"}],
+      "badges": [{"t": 29, "text": "2ND"}]
+    },
+    {
+      "id": "obs", "label": "OBSESSION",
+      "env": {"type": "fire", "seed": 3},
+      "env_keys": {"fire": [[0, 0.25], [20, 0.9]], "smoke": [[0, 0.1], [20, 0.5]]},
+      "props": [{"type": "rubble", "x": 0.62, "w": 0.24, "h": 0.75, "clear": [[6, 0], [16, 1]]}],
+      "characters": [
+        {"id": "obs", "x": 0.2, "beats": [
+          {"t": 0, "a": "idle"}, {"t": 2.5, "a": "run", "to_x": 0.45},
+          {"t": 5.5, "a": "punch", "facing": 1, "p": {"period": 0.3}},
+          {"t": 16, "a": "run", "to_x": 1.1}],
+          "say": [{"t": 6.5, "text": "Nothing will stop me.", "dur": 2}, {"t": 12, "text": "Come on... BREAK!", "style": "shout"}],
+          "states": [{"t": 5.5, "glow": "#FF2030"}]},
+        {"id": "npc1", "name": "bystander", "color": "#9AA0A8", "x": 0.08, "beats": [{"t": 0, "a": "sit_sad"}],
+         "say": [{"t": 17, "text": "Wait! I'm still here!", "dur": 2}]}
+      ],
+      "badges": [{"t": 17, "text": "1ST"}],
+      "fx": [{"t": 7, "kind": "debris", "x": 0.55, "y": 0.5, "dir": 1}, {"t": 12, "kind": "debris", "x": 0.6, "y": 0.5, "dir": 1}]
+    },
+    {
+      "id": "dis", "label": "DISCIPLINE",
+      "env": {"type": "fire", "seed": 4},
+      "env_keys": {"fire": [[0, 0.25], [20, 0.85]], "smoke": [[0, 0.1], [20, 0.4]]},
+      "characters": [
+        {"id": "dis", "x": 0.15, "beats": [
+          {"t": 0, "a": "idle"}, {"t": 2.5, "a": "walk", "to_x": 0.5},
+          {"t": 8, "a": "crouch"}, {"t": 10, "a": "walk", "to_x": 1.1, "dur": 14, "p": {"arms": "carry"}}],
+          "say": [{"t": 8.2, "text": "Hold still.", "dur": 1.6}, {"t": 16, "text": "Hang on. Almost there.", "dur": 2}]},
+        {"id": "npc2", "name": "bystander", "color": "#B8BEC6", "x": 0.56, "scale": 0.85, "z": 1,
+         "beats": [{"t": 0, "a": "lie", "p": {"back": true}}, {"t": 10, "a": "crouch", "x": 0.58, "to_x": 1.17, "dur": 14}]}
+      ],
+      "badges": [{"t": 24, "text": "3RD · 1 SAVED"}]
+    },
+    {
+      "id": "mot", "label": "MOTIVATION",
+      "env": {"type": "fire", "seed": 5},
+      "env_keys": {"fire": [[0, 0.25], [20, 0.8]], "smoke": [[0, 0.1], [20, 0.5]]},
+      "props": [{"type": "beam", "x": 0.42, "w": 0.34, "fall_t": 6.5, "angle": -4}],
+      "characters": [
+        {"id": "mot", "x": 0.2, "beats": [
+          {"t": 0, "a": "idle"}, {"t": 2.5, "a": "run", "to_x": 0.55},
+          {"t": 6.6, "a": "strain", "facing": -1}, {"t": 10, "a": "kneel"}, {"t": 14, "a": "despair"}],
+          "say": [{"t": 2.8, "text": "Easy! I've got this!", "dur": 2}, {"t": 10.5, "text": "Damn it...", "dur": 1.8}]},
+        {"id": "npc3", "name": "bystander", "color": "#9AA0A8", "x": 0.4, "beats": [{"t": 0, "a": "walk", "to_x": 0.46, "dur": 6}, {"t": 6.5, "a": "lie"}]}
+      ],
+      "label_changes": [{"t": 20, "label": "PURPOSE", "color": "#FFF4D6"}],
+      "lane_states": [{"t": 14, "grey": 0.9}, {"t": 20, "grey": 0}],
+      "titles": [{"t": 20, "dur": 1.0, "text": "PURPOSE", "color": "#FFF4D6"}]
+    }
+  ],
+  "ending": {"t": 32, "lines": ["WHICH ONE", "ARE *YOU?*"], "winner": "dis"}
+}
